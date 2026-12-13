@@ -1,0 +1,10 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+  functions = "netlify/functions"
+
+# Send every page address to the app so links like /set-password work.
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

@@ -1,0 +1,9 @@
+{
+  "name": "OnSite Tech App",
+  "short_name": "OnSite Tech",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0b3d66",
+  "icons": [{ "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}
